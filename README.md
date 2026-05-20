@@ -1,10 +1,2 @@
-# MLOps Signal Pipeline
-
-A minimal batch pipeline that loads OHLCV price data, computes a rolling mean on
-the `close` column, and generates a binary signal indicating whether price is
-above or below that mean. Designed for reproducibility, observability, and
-one-command Docker deployment.
-
----
-
-## Project Structure
+MLOps Signal Pipeline
+Dockerized batch pipeline that reads OHLCV market data, validates input, computes rolling mean on close prices, and generates deterministic buy/sell signals. Includes structured logging, metrics tracking, and reproducible execution via config-driven design.
