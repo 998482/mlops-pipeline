@@ -1,0 +1,30 @@
+2026-05-20 12:50:29  INFO      Job starting — MLOps signal pipeline
+2026-05-20 12:50:29  INFO      Loading config from: config.yaml
+2026-05-20 12:50:29  ERROR     Pipeline failed: Config file must be a valid YAML mapping.
+Traceback (most recent call last):
+  File "C:\Users\Acer\OneDrive\Desktop\PractiseEverything\internship-project\mlops-pipeline\run.py", line 108, in main
+    cfg = load_config(args.config)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\OneDrive\Desktop\PractiseEverything\internship-project\mlops-pipeline\run.py", line 34, in load_config
+    raise ValueError("Config file must be a valid YAML mapping.")
+ValueError: Config file must be a valid YAML mapping.
+2026-05-20 12:51:23  INFO      Job starting — MLOps signal pipeline
+2026-05-20 12:51:23  INFO      Loading config from: config.yaml
+2026-05-20 12:51:23  INFO      Config validated — seed=42  window=5  version=v1
+2026-05-20 12:51:23  INFO      Loading dataset from: data.csv
+2026-05-20 12:51:24  INFO      Rows loaded: 10000
+2026-05-20 12:51:24  INFO      Computing rolling mean (window=5)
+2026-05-20 12:51:24  INFO      Rolling mean complete — 9996 rows have a valid signal
+2026-05-20 12:51:24  INFO      Signal rate: 0.4991
+2026-05-20 12:51:24  INFO      Metrics written — rows=10000  signal_rate=0.4991  latency_ms=188
+2026-05-20 12:51:24  INFO      Job finished — status=success
+2026-05-20 13:05:48  INFO      Job starting — MLOps signal pipeline
+2026-05-20 13:05:48  INFO      Loading config from: config.yaml
+2026-05-20 13:05:48  INFO      Config validated — seed=42  window=5  version=v1
+2026-05-20 13:05:48  INFO      Loading dataset from: data.csv
+2026-05-20 13:05:48  INFO      Rows loaded: 10000
+2026-05-20 13:05:48  INFO      Computing rolling mean (window=5)
+2026-05-20 13:05:48  INFO      Rolling mean complete — 9996 rows have a valid signal
+2026-05-20 13:05:48  INFO      Signal rate: 0.4991
+2026-05-20 13:05:48  INFO      Metrics written — rows=10000  signal_rate=0.4991  latency_ms=54
+2026-05-20 13:05:48  INFO      Job finished — status=success
